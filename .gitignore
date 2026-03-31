@@ -1,0 +1,4 @@
+strategy1.py
+__pycache__/
+*.pyc
+*:Zone.Identifier
